@@ -1,5 +1,5 @@
 name: flutter_hbb
-description: Your Remote Desktop Software
+description: Aptitude Remote Help
 
 # The following line prevents the package from being accidentally published to
 # pub.dev using `pub publish`. This is preferred for private packages.
@@ -126,14 +126,14 @@ dependency_overrides:
 
 # rerun: flutter pub run flutter_launcher_icons
 flutter_icons:
-  image_path: "../res/icon.png"
+  image_path: "../res/aptitude-icon.png"
   remove_alpha_ios: true
   android: true
   ios: true
   windows:
     generate: true
   macos:
-    image_path: "../res/mac-icon.png"
+    image_path: "../res/aptitude-icon.png"
     generate: true
   linux: true
   web:

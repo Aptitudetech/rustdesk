@@ -56,3 +56,11 @@ vcpkg_installed
 flutter/lib/generated_plugin_registrant.dart
 libsciter.dylib
 flutter/web/
+# === Aptitude Remote Help branding assets ===
+# The blanket *png/*svg/*jpg rules above ignore all images. Re-include the
+# branded icon/logo PNGs so they are committed with the overlay (they are
+# source assets, not build output). Tracked res/*.png icons are unaffected.
+!res/aptitude-icon.png
+!flutter/assets/logo.png
+!flutter/assets/logo_light.png
+!flutter/assets/logo_dark.png
